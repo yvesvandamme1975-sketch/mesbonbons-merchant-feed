@@ -1,11 +1,11 @@
 {
- "releve": "2026-11-29 11:53",
+ "releve": "2026-11-30 06:52",
  "produits": 3358,
- "dans_flux": 3060,
- "en_stock": 1999,
+ "dans_flux": 3062,
+ "en_stock": 2000,
  "exclus": {
-  "prix absent": 289,
-  "page illisible": 7,
+  "prix absent": 290,
+  "page illisible": 4,
   "description vide": 2
  }
 }
