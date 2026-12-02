@@ -52,6 +52,10 @@ def main():
         w=csv.writer(f,delimiter=';')
         if new: w.writerow(['releve','id','adresse','stock','disponibilite','prix_TTC','erreur'])
         w.writerows(hist)
+    # État courant borné pour Charlie : le seul relevé qui vient d'être fait, écrit à côté puis renommé (jamais un fichier à moitié écrit).
+    with open('stock-courant.csv.tmp','w',newline='',encoding='utf-8') as f:
+        w=csv.writer(f,delimiter=';'); w.writerow(['releve','id','adresse','stock','disponibilite','prix_TTC','erreur']); w.writerows(hist)
+    os.replace('stock-courant.csv.tmp','stock-courant.csv')
     st={'releve':now,'produits':len(P),'dans_flux':len(feed),'en_stock':sum(1 for x in feed if x['availability']=='in_stock'),'exclus':excl}
     json.dump(st,open('status.json','w'),ensure_ascii=False,indent=1); print(json.dumps(st,ensure_ascii=False))
 if __name__=='__main__': main()
