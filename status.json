@@ -1,11 +1,17 @@
 {
- "releve": "2026-12-02 11:53",
+ "releve": "2026-12-04 13:04",
  "produits": 3358,
  "dans_flux": 3058,
- "en_stock": 1992,
+ "en_stock": 1986,
  "exclus": {
-  "prix absent": 297,
-  "page illisible": 1,
-  "description vide": 2
- }
+  "absent de la liste": 76,
+  "adresse différente dans la liste": 8,
+  "hors flux au dernier relevé du site": 216
+ },
+ "source": "erp+liste",
+ "releve_erp": "2026-12-04 13:04",
+ "releve_liste": "2026-12-04 14:44",
+ "date_releve": "la plus ancienne des deux sources",
+ "absentes_erp": 31,
+ "absentes_liste": 84
 }
