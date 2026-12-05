@@ -2,7 +2,7 @@
  "releve": "2026-12-05 08:53",
  "produits": 3358,
  "dans_flux": 3058,
- "en_stock": 1988,
+ "en_stock": 1987,
  "exclus": {
   "absent de la liste": 76,
   "adresse différente dans la liste": 8,
@@ -10,7 +10,7 @@
  },
  "source": "erp+liste",
  "releve_erp": "2026-12-05 08:53",
- "releve_liste": "2026-12-05 08:54",
+ "releve_liste": "2026-12-05 10:53",
  "date_releve": "la plus ancienne des deux sources",
  "absentes_erp": 31,
  "absentes_liste": 84
