@@ -1,5 +1,5 @@
 {
- "releve": "2026-12-08 22:54",
+ "releve": "2026-12-09 09:12",
  "produits": 3358,
  "dans_flux": 3056,
  "en_stock": 1969,
@@ -9,8 +9,8 @@
   "hors flux au dernier relevé du site": 216
  },
  "source": "erp+liste",
- "releve_erp": "2026-12-08 22:54",
- "releve_liste": "2026-12-09 00:53",
+ "releve_erp": "2026-12-09 09:12",
+ "releve_liste": "2026-12-09 09:13",
  "date_releve": "la plus ancienne des deux sources",
  "absentes_erp": 31,
  "absentes_liste": 86
